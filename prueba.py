@@ -1,5 +1,6 @@
 import prueba_libreria
+import biblioteca
+import random
 
-xd=[]
-prueba_libreria.listaxd(xd)
-print(xd)
+p = prueba_libreria.recortarEnDosDecimas(-1.4423523564)
+print(p)

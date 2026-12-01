@@ -94,41 +94,30 @@ def calculaClasificados(fase,todoD):
 La Fase Inicial no ha sido registrada en el sistema
 ===================================""")
             else:
-                pos = 0
-                clasificadosP = []
-
                 print("""===================================
-Clasificados en Fase Inicial
+Fase Inicial
 ===================================""")
-                for i in range(4):
-                    restantesD = []
+                
+                clasificadosP = []
+                mirarP = []
+                mirarD = []
+                for i in range(8):
+                        mirarD.append(int(todoD[0][i][1]))
+                        mirarP.append(i)
+                for eliminar in range(4):
+                    pos = 0
                     guardar = -1
-                    for i in range(8):
-                        if i not in clasificadosP:
-                            restantesD.append(int(todoD[0][i][1]))
-
-                    for i in restantesD:
+                    for i in mirarD:
                         if i > guardar:
                             guardar = i
                             x = pos        
                         pos += 1
-                    clasificadosP.append(x)
+                    clasificadosP.append(mirarP[x])
+                    mirarD.pop(x)
+                    mirarP.pop(x)
 
 
-                mayorAmenor = []
-                listos = []
-                pos = 0
-                mayor = 0
-                for i in range(4):
-                    for x in clasificadosP:
-                        if x not in listos:
-                            if  x > mayor:
-                                mayor = x
-                        pos += 1
-                    mayorAmenor.append(pos)
-                    listos.append(clasificadosP[pos])
-
-                for i in mayorAmenor:
+                for i in clasificadosP:
                     print(f"El equipo {todoD[0][i][0]} con {todoD[0][i][1]} puntos")
 
 
@@ -138,40 +127,29 @@ Clasificados en Fase Inicial
 La Fase Semifinal no ha sido registrada en el sistema
 ===================================""")
             else:
-                pos = 0
-                clasificadosP = []
-
                 print("""===================================
 Fase Semifinal
 ===================================""")
-                for i in range(2):
-                    restantesD = []
+                clasificadosP = []
+                mirarP = []
+                mirarD = []
+                for i in range(4):
+                        mirarD.append(int(todoD[1][i][1]))
+                        mirarP.append(i)
+                for eliminar in range(2):
+                    pos = 0
                     guardar = -1
-                    for i in range(4):
-                        if i not in clasificadosP:
-                            restantesD.append(int(todoD[1][i][1]))
-
-                    for i in restantesD:
+                    for i in mirarD:
                         if i > guardar:
                             guardar = i
                             x = pos        
                         pos += 1
-                    clasificadosP.append(x)
+                    clasificadosP.append(mirarP[x])
+                    mirarD.pop(x)
+                    mirarP.pop(x)
 
-                mayorAmenor = []
-                listos = []
-                pos = 0
-                mayor = 0
-                for i in range(4):
-                    for x in clasificadosP:
-                        if x not in listos:
-                            if  x > mayor:
-                                mayor = x
-                        pos += 1
-                    mayorAmenor.append(pos)
-                    listos.append(clasificadosP[pos])
 
-                for i in mayorAmenor:
+                for i in clasificadosP:
                     print(f"El equipo {todoD[1][i][0]} con {todoD[1][i][1]} puntos")
 
 
