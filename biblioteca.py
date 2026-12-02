@@ -160,4 +160,3 @@ def verificarPar(num):
     return verificar
 
 
-

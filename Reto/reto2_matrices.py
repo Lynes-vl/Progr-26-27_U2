@@ -18,7 +18,7 @@ def mostrarMatriz(matriz):
     for fila in matriz:
         mostrar=""
         for celda in fila:
-            espacios = 4 - len(str(celda))
+            espacios = 5 - len(str(celda))
             mostrar += f"{" " * espacios}{celda}"
         print(mostrar)
 
