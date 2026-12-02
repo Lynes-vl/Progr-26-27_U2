@@ -1,0 +1,151 @@
+Python
+nom=nombre; v=variable; d=dato;
+
+Cancelar código: # → al inicio de cualquier código para cancelar esa fila.
+Imprimir en pantalla: print() → dentro de () se usa otro código o varios con + entre ellos.
+Texto: “texto” → se puede usar “” o ‘’/ “““textos de diferentes líneas”””/ “\””
+Crear variable: nomV = d → se usa la variable al usar el nombre.
+
+Tipos de variables:
+str: v = “texto” → string: para formar cadenas de textos.
+int: v = n → integer: entero → para calc.
+float: v = n.n → float: flotante → nº con décimas, para calc.
+bool: v = True / False → boolean: booleano → dato lógico, verdad/falso.
+
+Analiza el tipo de dato de una variable: type(nom_v) → cambia el color(()).
+Unir variables: v1 + v2 →  deben ser del mismo tipo.
+Actualizar variables: v1 = v1 + v2 o v1 += v2
+
+Metodos:
+len(v) → lee la longitud de la cadena.
+vstr.find(“x”) → “encontrar” el indice/posicion de la letra en la variable str.
+
+vstr.upper() → coloca toda la variable a mayúscula.
+vstr.lower() → coloca toda  la variable a minúscula.
+
+
+
+vstr.replace(“letra”,“reemplazo”) → “reemplaza” un tipo de letra por otra.
+vstr.split(“x”/v) → divide el str a partir del caracter indicaco, espacios por defecto.
+
+Repetir cadena v * n → repite la variable el número de veces elegida.
+
+Convertir datos:
+v = str(v)
+v = int(v)
+v = float(v)
+
+Ingreso de datos:
+input() → el usuario añade información, entre () se puede poner textos.
+
+varis multiples: 
+print(f“texto {v}”) → combinación de múltiples formatos a srt señalados con {}.
+print(v, “texto”, (v1 + v2)) → separados por , se añaden diferentes formatos y el puesto que ocupa la , es remplazada en el print por un espacio.
+
+Biblioteca matemáticas:
+
+
+
+
+
+Operador de indexación: 
+v2 = v1[p.in:p.fin] → p.fin se excluye, [x:y), vacío = in o fin. 
+v2 = v1[p.in:p.fin:intervalo≠0]
+
+Funcion de Sice:
+
+
+
+if:
+(+, -, ==, !=, /, //, %, *) se lee en orden, una vez aceptado uno se cancelan los demás.
+if condición:
+→(si se cumple de realiza esto)
+
+elif condición:
+→(sino, si se cumple de realiza esto)
+
+else:
+→(si no se cumple nada se realiza esto)
+
+Operadores lógicos (if):
+and → añadir otra condición a cumplir al if.
+or →  añadir otra condición posible al if.
+not → invertir el if, si no se cumple se realiza.
+not v → comprueba si la variable está vacía (true) o no (false)
+
+match:
+(if simplificado, con unico operador lógico | que sustituye a or)
+match v:
+	case condición:
+		→(si se cumple de realiza esto)
+
+	case condición:
+		→(sino, si se cumple de realiza esto)
+
+	case _:
+		→(si no se cumple nada se realiza esto)
+For:
+for i in range(0,nº):       range(inicio, menor que el fin, incremento o decremento)
+	→(instrucciones que se repetirán nº veces)
+
+Bucle while:
+while condición:
+→(siempre que se cumpla se realizará, si condición == True → bucle infinito hasta un break)
+
+Break:
+break → es para gays, si lo usas sos remil puto.
+
+Biblioteca random:
+import random → Importar la biblioteca random.
+random.randint(nº1, nº2) → nº aleatorio entre [nº1 y nº2].
+
+Listas:
+nomL = [d1,...,dX] → una lista es una variable que almacena varios datos.
+nomL[n] → hace referencia al dato concreto de la lista en la posición n.
+nomL.append(d) → añade un dato adicional a la lista ya creada.
+nomL.append(dY, dZ) → añade varios datos en ese orden.
+nomL.append([dY, dZ]) → añade una lista dentro de otra lista.
+nomL.insert(n, dY) → añade en la posición indicada, mueve a la derecha.
+nomL.pop(n) → elimina el dato de la posición n.
+nomL.remove(d) → elimina el primer dato en la lista exactamente igual.
+Al usar [:] en una L el resultado no será un dato, sino otra lista.
+
+
+	+ in:
+	d in nomL → si este dato aparece en la lista, da un booleano True.
+	d in nomL[p.in:p.fin] → si este dato aparece en esta parte de la lista.
+	d not in nomL → si este dato no aparece en la lista, da un booleano True.
+	
++ For:
+	for x in nomL: → x va tomando el valor de cada dato de la lista.
+
+Funciones:
+nomF → Intentamos que el nombre de la función lleve verbo.
+def nomF(parametro1, …, parametroN): → Datos que llegan a la función.
+	…		→ Procesos que se realizan.
+return v 	→ Dato que devuelve tras el proceso, opcional.
+
+def nomF(parametro1 = valorPorDefecto): →  Si no se recibe dato tomará ese valor.
+
+global v → Cuidao cacho gay.
+
+Importar:
+import nomArchivo → Importa todas las funciones.
+	nomArchivo.nomF() → Usar la función concreta.
+
+from nomArchivo import nomF1, …, nomFN o * → Importa x funciones o todos (*).
+	nomF() → Usar la función concreta.
+
+
+Problema!!! → En ambos casos se usan las funciones y el código fuera de estas.
+
+if __name__ == “__main__”: → Código que se ejecutará solo dentro del archivo.
+
+Mutabilidad:
+Mutables (listas, …) → Se modifican directamente, (por localización de almacenamiento).
+No Mutables (int, str, float, bool) → Requiere de un return, (copia el valor del dato).
+
+Tests:
+assert(nomF(parametro1, …, parametroN) condición): → Si es False detiene la función.
+
+index

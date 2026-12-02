@@ -161,3 +161,46 @@ def verificarPar(num):
 
 
 
+
+
+def recuerda():
+    Metodos:
+    len(v) → lee la longitud de la cadena.
+    vstr.find(“x”) → “encontrar” el indice/posicion de la letra en la variable str.
+
+    vstr.upper() → coloca toda la variable a mayúscula.
+    vstr.lower() → coloca toda  la variable a minúscula.
+
+
+
+    vstr.replace(“letra”,“reemplazo”) → “reemplaza” un tipo de letra por otra.
+    vstr.split(“x”/v) → divide el str a partir del caracter indicaco, espacios por defecto.
+
+
+    Listas:
+    nomL = [d1,...,dX] → una lista es una variable que almacena varios datos.
+    nomL[n] → hace referencia al dato concreto de la lista en la posición n.
+    nomL.append(d) → añade un dato adicional a la lista ya creada.
+    nomL.append(dY, dZ) → añade varios datos en ese orden.
+    nomL.append([dY, dZ]) → añade una lista dentro de otra lista.
+    nomL.insert(n, dY) → añade en la posición indicada, mueve a la derecha.
+    nomL.pop(n) → elimina el dato de la posición n.
+    nomL.remove(d) → elimina el primer dato en la lista exactamente igual.
+
+
+    if __name__ == “__main__”: → Código que se ejecutará solo dentro del archivo.
+
+
+    Tests:
+    assert(nomF(parametro1, …, parametroN) condición): → Si es False detiene la función.
+
+    Biblioteca matemáticas:
+    import math → importar biblioteca matemáticas.
+    round(v) → redondeo.
+    math.ceil(v) → aproximación ↑.
+    math.floor(v) → aproximación ↓.
+    abs(v) → valor absoluto.
+    pow(v, exponente) → potencia.
+    math.sqrt(v) → raíz cuadrada.
+    max(v1, v2, v3) → halla el valor máximo.
+    min(v1, v2, v3) → halla el valor mínimo.
