@@ -12,8 +12,6 @@ def colocar(t,fila,columna,ficha):
     verificar = "True"
     espacios = [0,1,2]
 
-    
-
     if fila not in espacios or columna not in espacios:
         verificar = "False   (fuera)"
 
