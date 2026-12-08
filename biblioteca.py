@@ -1,14 +1,16 @@
-def sumarLista(listaDeNum):
+#Números-------------------------------------------------------------------------------------------------------------------------------------
+def sumar_Lista(listaDeNum):
     x = 0
+
     for i in listaDeNum:
         x += i
     return x
 
-def calcularMedia(listaDeNum):
-    return sumarLista(listaDeNum)/len(listaDeNum)
+def calcular_Media(listaDeNum):
+    return sumar_Lista(listaDeNum)/len(listaDeNum)
 
 
-def recortarEnDosDecimas(num):
+def recortar_En_Dos_Decimas(num):
     return int(num*100)/ 100
 
 
@@ -16,57 +18,95 @@ def resta(x,y):
     return x-y
 
 
-def listaSinRepetir(lista):
+def verificar_Par(num):
+    verificar = True
+
+    if num % 2 != 0:
+        verificar = False
+    return verificar
+
+
+#Tiempos------------------------------------------------------------------------------------------------------------------------------------
+def segundos_A_Tiempo(total):
+    h = total//3600
+    minut = (total%3600)//60
+    s = (total%3600)%60
+    return h,minut,s
+
+
+def minutos_A_Tiempo(total):
+    h = total//60
+    minut = total%60
+    s = total * 60
+    return h,minut,s
+
+
+def horas_A_Tiempo(total):
+    h = total
+    minut = total * 60
+    s = total * 3600
+    return h,minut,s
+
+
+
+#Listas--------------------------------------------------------------------------------------------------------------------------------------
+def lista_Sin_Repetir(lista):
     listaSinRep = []
+
     for palabra in lista:
+
         if palabra not in listaSinRep:
             listaSinRep.append(palabra)
     return listaSinRep
 
 
-def sacarElMayorDP(listaDeNum):
+def sacar_Mayor_DP(listaDeNum):
     mayorD = listaDeNum[0]
     mayorP = 0
     pos = 0
 
     for x in listaDeNum:
+
         if x > mayorD:
             mayorD = x
             mayorP = pos
+        
         pos += 1
     return mayorD,mayorP
 
-def sacaElMayorD(listaDeNum):
-    mayor,pos = sacarElMayorDP(listaDeNum)
+def sacar_Mayor_D(listaDeNum):
+    mayor,pos = sacar_Mayor_DP(listaDeNum)
     return mayor
 
-def sacaElMayorP(listaDeNum):
-    mayor,pos = sacarElMayorDP(listaDeNum)
+def sacar_Mayor_P(listaDeNum):
+    mayor,pos = sacar_Mayor_DP(listaDeNum)
     return pos
 
 
-def sacarElMenorDP(listaDeNum):
+def sacar_Menor_DP(listaDeNum):
     menorD = listaDeNum[0]
     menorP = 0
     pos = 0
 
     for x in listaDeNum:
+
         if x < menorD:
             menorD = x
             menorP = pos
+        
         pos += 1
     return menorD,menorP
 
-def sacaElMenorD(listaDeNum):
-    menor,pos = sacarElMenorDP(listaDeNum)
+def sacar_Menor_D(listaDeNum):
+    menor,pos = sacar_Menor_DP(listaDeNum)
     return menor
 
-def sacarElMenorP(listaDeNum):
-    menor,pos = sacarElMenorDP(listaDeNum)
+def sacar_Menor_P(listaDeNum):
+    menor,pos = sacar_Menor_DP(listaDeNum)
     return pos
 
 
-def listaMayorMenorDP(listaDeNum):
+def lista_Mayor_Menor_DP(listaDeNum):
     copiaD = listaDeNum[:]
     copiaP = []
 
@@ -79,27 +119,31 @@ def listaMayorMenorDP(listaDeNum):
         pos = 0
         mayorD = copiaD[0]
         mayorP = 0
+
         for dato in copiaD:
+
             if dato > mayorD:
                 mayorD = dato
                 mayorP = pos
+            
             pos += 1
+        
         mayoraMenorD.append(mayorD)
         mayoraMenorP.append(copiaP[mayorP])
         copiaD.pop(mayorP)
         copiaP.pop(mayorP)
     return mayoraMenorD,mayoraMenorP
 
-def listaMayorMenorD(listaDeNum):
-    mayoraMenorD,mayoraMenorP = listaMayorMenorDP(listaDeNum)
+def lista_Mayor_Menor_D(listaDeNum):
+    mayoraMenorD,mayoraMenorP = lista_Mayor_Menor_DP(listaDeNum)
     return mayoraMenorD
 
-def listaMayorMenorP(listaDeNum):
-    mayoraMenorD,mayoraMenorP = listaMayorMenorDP(listaDeNum)
+def lista_Mayor_Menor_P(listaDeNum):
+    mayoraMenorD,mayoraMenorP = lista_Mayor_Menor_DP(listaDeNum)
     return mayoraMenorP
 
 
-def listaMenorMayorDP(listaDeNum):
+def lista_Menor_Mayor_DP(listaDeNum):
     copiaD = listaDeNum[:]
     copiaP = []
 
@@ -112,113 +156,119 @@ def listaMenorMayorDP(listaDeNum):
         pos = 0
         menorD = copiaD[0]
         menorP = 0
+
         for dato in copiaD:
+
             if dato < menorD:
                 menorD = dato
                 menorP = pos
+            
             pos += 1
+        
         menoraMayorD.append(menorD)
         menoraMayorP.append(copiaP[menorP])
         copiaD.pop(menorP)
         copiaP.pop(menorP)
     return menoraMayorD,menoraMayorP
 
-def listaMenorMayorD(listaDeNum):
-    menoraMayorD,menoraMayorP = listaMenorMayorDP(listaDeNum)
+def lista_Menor_Mayor_D(listaDeNum):
+    menoraMayorD,menoraMayorP = lista_Menor_Mayor_DP(listaDeNum)
     return menoraMayorD
 
-def listaMenorMayorP(listaDeNum):
-    menoraMayorD,menoraMayorP = listaMenorMayorDP(listaDeNum)  
+def lista_Menor_Mayor_P(listaDeNum):
+    menoraMayorD,menoraMayorP = lista_Menor_Mayor_DP(listaDeNum)  
     return menoraMayorP
 
 
-def calcularMaxMini(listaDeNum):
+def calcular_Max_y_Mini(listaDeNum):
     maxi=listaDeNum[0]
     mini=listaDeNum[0]
 
     for i in listaDeNum:
+
         if i>maxi:
             maxi=i
+        
         if i<mini:
             mini=i
     return maxi,mini
 
-def calcularMax(listaDeNum):
-    maxi,mini= calcularMaxMini(listaDeNum)
+def calcular_Max(listaDeNum):
+    maxi,mini= calcular_Max_y_Mini(listaDeNum)
     return maxi
 
-def calcularMini(listaDeNum):
-    maxi,mini= calcularMaxMini(listaDeNum)
+def calcular_Mini(listaDeNum):
+    maxi,mini= calcular_Max_y_Mini(listaDeNum)
     return mini
 
 
-def verificarPar(num):
-    verificar = True
 
-    if num % 2 != 0:
-        verificar = False
-    return verificar
-
-
-def imprimirMatrizCruda(matriz):
+#Matrices------------------------------------------------------------------------------------------------------------------------------------------------
+def imprimir_Matriz_Cruda(matriz):
     for fila in matriz:
         print(fila)
 
 
-def imprimirMatrizLimpia(matriz):
+def imprimir_Matriz_Limpia(matriz):
     for fila in matriz:
         mostrar=""
+
         for celda in fila:
             espacios = 5 - len(str(celda))
-            mostrar += f"{" " * espacios}{celda}"
+            mostrar += f"{' ' * espacios}{celda}"
         print(mostrar)
 
 
+def fila_completa(matriz,x):
+    filaCompleta = False
+    fila = 0
+    
+    nDeCeldasPorFila = len(matriz[0])
+    nDeCeldasPorColumna = len(matriz)
+
+    while not filaCompleta and fila < nDeCeldasPorColumna:
+        racha = 0
+
+        for celda in matriz[fila]:
+            if celda == x:
+                racha += 1
+        
+        if racha == nDeCeldasPorFila:
+            filaCompleta = True
+        
+        fila += 1
+    return filaCompleta
 
 
+def columna_completa(matriz,x):
+    columnaCompleta = False
+    columna = 0
+    nDeCeldasPorFila = len(matriz[0])
+    nDeCeldasPorColumna = len(matriz)
+
+    while not columnaCompleta and columna < nDeCeldasPorFila:
+        racha = 0
+        fila = 0
+
+        while not columnaCompleta and fila < nDeCeldasPorColumna:
+
+            if matriz[fila][columna] == x:
+                racha += 1
+            fila += 1
+        
+        if racha == nDeCeldasPorColumna:
+            columnaCompleta = True
+        
+        columna += 1
+    return columnaCompleta
 
 
-
-def recuerda():
-    Metodos:
-    len(v) → lee la longitud de la cadena.
-    vstr.find(“x”) → “encontrar” el indice/posicion de la letra en la variable str.
-
-    vstr.upper() → coloca toda la variable a mayúscula.
-    vstr.lower() → coloca toda  la variable a minúscula.
-
-
-
-    vstr.replace(“letra”,“reemplazo”) → “reemplaza” un tipo de letra por otra.
-    vstr.split(“x”/v) → divide el str a partir del caracter indicaco, espacios por defecto.
-
-
-    Listas:
-    nomL = [d1,...,dX] → una lista es una variable que almacena varios datos.
-    nomL[n] → hace referencia al dato concreto de la lista en la posición n.
-    nomL.append(d) → añade un dato adicional a la lista ya creada.
-    nomL.append(dY, dZ) → añade varios datos en ese orden.
-    nomL.append([dY, dZ]) → añade una lista dentro de otra lista.
-    nomL.insert(n, dY) → añade en la posición indicada, mueve a la derecha.
-    nomL.pop(n) → elimina el dato de la posición n.
-    nomL.remove(d) → elimina el primer dato en la lista exactamente igual.
-
-
-    if __name__ == “__main__”: → Código que se ejecutará solo dentro del archivo.
-
-
-    Tests:
-    assert(nomF(parametro1, …, parametroN) condición): → Si es False detiene la función.
-
-    Biblioteca matemáticas:
-    import math → importar biblioteca matemáticas.
-    round(v) → redondeo.
-    math.ceil(v) → aproximación ↑.
-    math.floor(v) → aproximación ↓.
-    abs(v) → valor absoluto.
-    pow(v, exponente) → potencia.
-    math.sqrt(v) → raíz cuadrada.
-    max(v1, v2, v3) → halla el valor máximo.
-    min(v1, v2, v3) → halla el valor mínimo.
-
-
+def Traspuesta(matriz):
+    traspuesta = []
+    pos = 0
+    for columna in range(len(matriz[0])):
+        traspuesta.append([])
+        for fila in range(len(matriz)):
+            traspuesta[pos].append(matriz[fila][columna])
+        pos += 1
+    return traspuesta

@@ -5,5 +5,9 @@ import random
 
 
 
-
-print("-" * -100000)
+def invertir_cadena(cadena):
+    resultado = ""
+    for letra in cadena:
+        resultado = f"{letra}" + " " + f"{resultado}"
+    return resultado
+print(invertir_cadena([1,2,5.76,"pepe"]))

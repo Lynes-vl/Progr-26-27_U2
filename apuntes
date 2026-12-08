@@ -1,6 +1,3 @@
-Python
-nom=nombre; v=variable; d=dato;
-
 Cancelar código: # → al inicio de cualquier código para cancelar esa fila.
 Imprimir en pantalla: print() → dentro de () se usa otro código o varios con + entre ellos.
 Texto: “texto” → se puede usar “” o ‘’/ “““textos de diferentes líneas”””/ “\””
@@ -26,7 +23,7 @@ vstr.lower() → coloca toda  la variable a minúscula.
 
 
 vstr.replace(“letra”,“reemplazo”) → “reemplaza” un tipo de letra por otra.
-vstr.split(“x”/v) → divide el str a partir del caracter indicaco, espacios por defecto.
+vstr.split(“x”/v) → divide el str por el caracter/es indicaco, espacio por defecto.
 
 Repetir cadena v * n → repite la variable el número de veces elegida.
 
@@ -43,18 +40,23 @@ print(f“texto {v}”) → combinación de múltiples formatos a srt señalados
 print(v, “texto”, (v1 + v2)) → separados por , se añaden diferentes formatos y el puesto que ocupa la , es remplazada en el print por un espacio.
 
 Biblioteca matemáticas:
-
-
-
-
+import math → importar biblioteca matemáticas.
+round(v) → redondeo.
+math.ceil(v) → aproximación ↑.
+math.floor(v) → aproximación ↓.
+abs(v) → valor absoluto.
+pow(v, exponente) → potencia.
+math.sqrt(v) → raíz cuadrada.
+max(v1, v2, v3) → halla el valor máximo.
+min(v1, v2, v3) → halla el valor mínimo.
 
 Operador de indexación: 
 v2 = v1[p.in:p.fin] → p.fin se excluye, [x:y), vacío = in o fin. 
 v2 = v1[p.in:p.fin:intervalo≠0]
 
 Funcion de Sice:
-
-
+##
+##
 
 if:
 (+, -, ==, !=, /, //, %, *) se lee en orden, una vez aceptado uno se cancelan los demás.
