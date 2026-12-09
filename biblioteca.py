@@ -219,7 +219,7 @@ def imprimir_Matriz_Limpia(matriz):
         print(mostrar)
 
 
-def fila_completa(matriz,x):
+def comprobar_Fila_Completa(matriz,x):
     filaCompleta = False
     fila = 0
     
@@ -240,7 +240,7 @@ def fila_completa(matriz,x):
     return filaCompleta
 
 
-def columna_completa(matriz,x):
+def comprobar_Columna_Completa(matriz,x):
     columnaCompleta = False
     columna = 0
     nDeCeldasPorFila = len(matriz[0])
@@ -263,12 +263,30 @@ def columna_completa(matriz,x):
     return columnaCompleta
 
 
+def sacar_Columna(matriz,columna):
+    x = []
+    for i in matriz:
+        x.append(i[columna])
+    return x
+
 def Traspuesta(matriz):
     traspuesta = []
-    pos = 0
     for columna in range(len(matriz[0])):
-        traspuesta.append([])
-        for fila in range(len(matriz)):
-            traspuesta[pos].append(matriz[fila][columna])
-        pos += 1
+        traspuesta.append(sacar_Columna(matriz,columna))
     return traspuesta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -10,3 +10,4 @@ print(biblio.esCuadrada(matriz))
 print(biblio.devuelveDiagonalPrincipal(matriz))
 print(biblio.devuelveDiagonalSecundaria(matriz))
 #c
+print(biblio.sumaDiagonal(matriz,True))
